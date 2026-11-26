@@ -1,0 +1,49 @@
+{
+  "name": "dsh-turn-notify",
+  "version": "0.5.0",
+  "type": "module",
+  "description": "Top-most desktop cards when a reply finishes or a Session waits for your approval or answer, visible while the window is minimized or Do Not Disturb is on.",
+  "license": "MIT",
+  "author": "scoaming",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/scoaming/dsh-turn-notify.git"
+  },
+  "homepage": "https://github.com/scoaming/dsh-turn-notify#readme",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "notification",
+    "toast"
+  ],
+  "engines": {
+    "node": ">=22.6"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "popup.ps1",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-layout"
+      ]
+    }
+  }
+}

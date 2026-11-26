@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Turn Notifications",
+    "description": "Pops a top-most card in the bottom-right corner when a reply finishes or a Session waits for your approval or answer, even while the window is minimized or Do Not Disturb is on.",
+    "detail": "docs/DETAIL.md"
+  }
+}
